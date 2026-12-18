@@ -4,7 +4,6 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Nick Schermer <nick@xfce.org>, 2017
 # Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026
 # 
 #, fuzzy
@@ -34,7 +33,7 @@ msgstr "Плагин"
 #: panel-plugin/sample-dialogs.c:54
 #, c-format
 msgid "Unable to open the following url: %s"
-msgstr "Келесі url-ды ашу мүмкін емес: %s"
+msgstr "Мына URL адресін ашу мүмкін емес: %s"
 
 #. create the dialog
 #: panel-plugin/sample-dialogs.c:84 panel-plugin/sample.desktop.in:5
@@ -51,7 +50,7 @@ msgstr "_Жабу"
 
 #: panel-plugin/sample-dialogs.c:128
 msgid "This is a sample plugin"
-msgstr "Бұл - үлгі плагині"
+msgstr "Бұл — үлгі плагині"
 
 #: panel-plugin/sample.desktop.in:6
 msgid "Sample plugin for the Xfce panel"
