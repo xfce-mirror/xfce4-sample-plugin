@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xfce-panel-plugins.xfce4-sample-plugin\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2025-07-18 11:08+0200\n"
+"POT-Creation-Date: 2026-12-28 01:01+0100\n"
 "PO-Revision-Date: 2017-07-25 11:30+0000\n"
 "Last-Translator: Balázs Meskó <meskobalazs@mailbox.org>, 2025\n"
 "Language-Team: Hungarian (https://app.transifex.com/xfce/teams/16840/hu/)\n"
@@ -31,11 +31,6 @@ msgstr "Minta"
 msgid "Plugin"
 msgstr "Bővítmény"
 
-#: panel-plugin/sample-dialogs.c:54
-#, c-format
-msgid "Unable to open the following url: %s"
-msgstr "A következő URL megnyitása meghiúsult: %s"
-
 #. create the dialog
 #: panel-plugin/sample-dialogs.c:84 panel-plugin/sample.desktop.in:5
 msgid "Sample Plugin"
@@ -49,7 +44,7 @@ msgstr "_Súgó"
 msgid "_Close"
 msgstr "_Bezárás"
 
-#: panel-plugin/sample-dialogs.c:128
+#: panel-plugin/sample-dialogs.c:132
 msgid "This is a sample plugin"
 msgstr "Ez egy mintabővítmény"
 
