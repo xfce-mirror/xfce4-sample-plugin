@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xfce-panel-plugins.xfce4-sample-plugin\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2025-07-18 11:08+0200\n"
+"POT-Creation-Date: 2026-12-28 01:01+0100\n"
 "PO-Revision-Date: 2017-07-25 11:30+0000\n"
 "Last-Translator: Michal Várady <miko.vaji@gmail.com>, 2026\n"
 "Language-Team: Czech (https://app.transifex.com/xfce/teams/16840/cs/)\n"
@@ -32,11 +32,6 @@ msgstr "Ukázka"
 msgid "Plugin"
 msgstr "Zásuvný modul"
 
-#: panel-plugin/sample-dialogs.c:54
-#, c-format
-msgid "Unable to open the following url: %s"
-msgstr "Nelze otevřít následující adresu URL: %s"
-
 #. create the dialog
 #: panel-plugin/sample-dialogs.c:84 panel-plugin/sample.desktop.in:5
 msgid "Sample Plugin"
@@ -50,7 +45,7 @@ msgstr "_Nápověda"
 msgid "_Close"
 msgstr "_Zavřít"
 
-#: panel-plugin/sample-dialogs.c:128
+#: panel-plugin/sample-dialogs.c:132
 msgid "This is a sample plugin"
 msgstr "Toto je ukázkový zásuvný modul"
 
