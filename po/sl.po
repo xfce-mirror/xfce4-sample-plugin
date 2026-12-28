@@ -4,7 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Kernc, 2017
+# K, 2017
 # Nick Schermer <nick@xfce.org>, 2024
 # Arnold Marko <arnold.marko@gmail.com>, 2025
 # 
@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xfce-panel-plugins.xfce4-sample-plugin\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2025-07-18 11:08+0200\n"
+"POT-Creation-Date: 2026-12-28 01:01+0100\n"
 "PO-Revision-Date: 2017-07-25 11:30+0000\n"
 "Last-Translator: Arnold Marko <arnold.marko@gmail.com>, 2025\n"
 "Language-Team: Slovenian (https://app.transifex.com/xfce/teams/16840/sl/)\n"
@@ -32,11 +32,6 @@ msgstr "Primer"
 msgid "Plugin"
 msgstr "Vtičnik"
 
-#: panel-plugin/sample-dialogs.c:54
-#, c-format
-msgid "Unable to open the following url: %s"
-msgstr "Ni bilo mogoče odpreti URL naslova: %s"
-
 #. create the dialog
 #: panel-plugin/sample-dialogs.c:84 panel-plugin/sample.desktop.in:5
 msgid "Sample Plugin"
@@ -50,7 +45,7 @@ msgstr "Pomo_č"
 msgid "_Close"
 msgstr "_Zapri"
 
-#: panel-plugin/sample-dialogs.c:128
+#: panel-plugin/sample-dialogs.c:132
 msgid "This is a sample plugin"
 msgstr "To je primer vtičnika"
 
